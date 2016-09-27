@@ -16,4 +16,4 @@ auto crc32 = indi::crc::calculate<32>(
 
 ## What’s on this wiki
 * [[Documentation]]
-* [[About the project|About]]
+* [[About the project]]
